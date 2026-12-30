@@ -5,6 +5,7 @@ html{-webkit-text-size-adjust:100%;background:var(--paper);scroll-padding-top:24
 body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.5 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
 img{display:block;max-width:100%}
+.nb{white-space:nowrap}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:6px}
 h1,h2{font-weight:600;letter-spacing:-.028em;line-height:1.05;text-wrap:balance}
 h2{font-size:clamp(2rem,1.4rem + 2.2vw,3.25rem)}

@@ -26,7 +26,7 @@
   <div>
     <p class="state">NatureNLP. Past research from spring 2025, now ended.</p>
     <h1>Can brain rhythms improve a language model?</h1>
-    <p class="lead">In April and May 2025, Masoud Masoori added rhythm layers to GPT-2, trained them and tested the result against the original. The original scored better.</p>
+    <p class="lead">In April and May 2025, Masoud Masoori added rhythm layers to <span class="nb">GPT-2</span>, trained them and tested the result against the original. The original scored better.</p>
     <p class="act"><a class="btn" href="#results">See the results</a></p>
   </div>
   <figure>
@@ -41,7 +41,7 @@
 <section class="two">
   <h2 data-enter="words">Brains run on rhythms</h2>
   <div data-enter="words">
-    <p class="lead">Brain activity comes in waves, some slow and some fast. GPT-2 has nothing built to copy them. NatureNLP asked a simple question: if you give it some, does it get better at predicting words?</p>
+    <p class="lead">Brain activity comes in waves, some slow and some fast. <span class="nb">GPT-2</span> has nothing built to copy them. NatureNLP asked a simple question: if you give it some, does it get better at predicting words?</p>
   </div>
 </section>
 
@@ -51,10 +51,10 @@
     <p class="after">Written in PyTorch with Hugging Face Transformers. The dates come from the files.</p>
   </div>
   <ol class="vers" data-enter="show">
-    <li><div><h3>Version 3</h3><span>April 24</span></div><p>A first rhythm layer on top of GPT-2 medium, trained on 2,000 film reviews.</p></li>
+    <li><div><h3>Version 3</h3><span>April 24</span></div><p>A first rhythm layer on top of <span class="nb">GPT-2</span> medium, trained on 2,000 film reviews.</p></li>
     <li><div><h3>Version 4</h3><span>April 25</span></div><p>Five rhythms side by side, and a part that steps in when a neuron goes quiet. Same base model, same reviews.</p></li>
-    <li><div><h3>Version 5</h3><span>April 26</span></div><p>Twelve parallel paths and four small expert networks, on the smaller GPT-2, with 4,000 reviews.</p></li>
-    <li><div><h3>Version 6</h3><span>May 9</span></div><p>Scripts to train GPT-2 and Mistral 7B on reviews, code and maths, without the rhythm layer.</p></li>
+    <li><div><h3>Version 5</h3><span>April 26</span></div><p>Twelve parallel paths and four small expert networks, on the smaller <span class="nb">GPT-2</span>, with 4,000 reviews.</p></li>
+    <li><div><h3>Version 6</h3><span>May 9</span></div><p>Scripts to train <span class="nb">GPT-2</span> and Mistral 7B on reviews, code and maths, without the rhythm layer.</p></li>
   </ol>
 </section>
 
@@ -64,13 +64,13 @@
     <p class="lead" style="max-width:34em;margin-top:18px">The score is called perplexity. It says how surprised a model is by real text, so lower is better.</p>
   </div>
   <div class="chart" data-enter="show">
-    <div class="bar"><b>GPT-2 medium, the original <i>26.0</i></b><div style="--w:75.45%"></div></div>
+    <div class="bar"><b><span class="nb">GPT-2</span> medium, the original <i>26.0</i></b><div style="--w:75.45%"></div></div>
     <div class="bar n"><b>NatureNLP version 4 <i>34.5</i></b><div style="--w:100%"></div></div>
   </div>
   <div class="notes" data-enter="words">
-    <div><h3>Version 5 broke</h3><p>It scored about 50,000, against 42 for the smaller GPT-2. The model chooses from 50,257 word pieces, so that is close to blind guessing. It points to a fault in the build, and says little about the idea. The log of that run isn't in the public code.</p></div>
+    <div><h3>Version 5 broke</h3><p>It scored about 50,000, against 42 for the smaller <span class="nb">GPT-2</span>. The model chooses from 50,257 word pieces, so that is close to blind guessing. It points to a fault in the build, and says little about the idea. The log of that run isn't in the public code.</p></div>
     <div><h3>Versions 3 and 6</h3><p>No test results were saved for either, so there is nothing to report.</p></div>
-    <div><h3>How far to trust this</h3><p>The test was four short prompts, which is very small. GPT-2 also hadn't had the extra training on film reviews, so part of the gap may come from that and not from the layer.</p></div>
+    <div><h3>How far to trust this</h3><p>The test was four short prompts, which is very small. <span class="nb">GPT-2</span> also hadn't had the extra training on film reviews, so part of the gap may come from that and not from the layer.</p></div>
   </div>
 </section>
 
@@ -84,7 +84,7 @@
 <section>
   <h2 data-enter="words">What it taught</h2>
   <ul class="less" data-enter="words">
-    <li><h3>Train the original too</h3><p>Give a plain GPT-2 the same reviews. Then the layer is the only difference left to measure.</p></li>
+    <li><h3>Train the original too</h3><p>Give a plain <span class="nb">GPT-2</span> the same reviews. Then the layer is the only difference left to measure.</p></li>
     <li><h3>Change one thing at a time</h3><p>Version 4 added several ideas at once, so the test can't say which of them hurt.</p></li>
     <li><h3>Test on far more text</h3><p>Four prompts can't settle a question like this. Thousands of unseen passages could.</p></li>
     <li><h3>Keep the log behind every number</h3><p>Earlier versions of this page made claims that no saved test supports. They have been taken out.</p></li>
